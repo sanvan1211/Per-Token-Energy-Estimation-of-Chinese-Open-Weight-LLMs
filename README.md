@@ -1,2 +1,9 @@
 # PAI_final_project-
 Final Project for Stanford University's Probability for Artificial Intelligence (PAI): Predicting the Energy Use of Unmeasured Chinese LLMs 
+
+## Question: 
+How much energy do the newest Chinese Open-weight models, such as **Kimi K3, Qwen 3.8, Deepseek V4 Flash, GLM 5.2,Seed-OSS** use per token. 
+
+None of these models have been measured by an independent benchmark, this project learns how energy scales with model size that have beeb measured and then predicts the unmeasured ones. Each prediction is a range. 
+
+Also, this project is not a test for accuracy, rather, it’s an implementation of the concepts taught in Stanford's Probability for Artificial Intelligence (PAI). This online course is modeled after Stanford's CS109-_Probability for Computer Scientists_. 
