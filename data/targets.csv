@@ -1,0 +1,6 @@
+model,lab,active_params_b_low,active_params_b_high,precision,source_url
+Kimi K3,Moonshot,104,104,mxfp4,https://raw.githubusercontent.com/MoonshotAI/Kimi-K3/main/README.md
+Qwen 3.8 flagship,Alibaba,95,95,bfloat16,https://rits.shanghai.nyu.edu/ai/qwen3-8-2-4t-a95b-alibaba-open-weights-its-max-tier-flagship/
+DeepSeek V4 Flash,DeepSeek,13,13,unknown,https://sebastianraschka.com/llm-architecture-gallery/models/deepseek-v4-flash/
+GLM 5.2,Z.ai,30,50,bfloat16,https://inferencex.semianalysis.com/model/glm-5-2
+Seed-OSS-36B,ByteDance,36,36,bfloat16,https://github.com/ByteDance-Seed/seed-oss
