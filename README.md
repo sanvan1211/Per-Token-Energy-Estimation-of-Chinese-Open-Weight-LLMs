@@ -50,12 +50,6 @@ ln(energy) vs ln(size)       logs             │
 | Gradient ascent / descent | Fitting the slope numerically and checking it against the hand formula |
 | Bayes' theorem | Prior guess × likelihood → posterior for the slope |
 | Train/test split | Locked DeepSeek test set, opened once |
- 
-### Calculus used (AP Calculus AB only)
- 
-- Derivative of a parabola set to zero, plus the second derivative test
-- Gradient descent on a one-variable function
-- Integrals as area (trapezoid-rule sums) for probabilities
 ---
  
 ## Models
@@ -67,21 +61,4 @@ ln(energy) vs ln(size)       logs             │
 | **Predictions** (unmeasured) | Kimi K3 (Moonshot), Qwen 3.8 flagship (Alibaba), DeepSeek V4 Flash, GLM 5.2 (Z.ai), Seed-OSS-36B (ByteDance) |
  
 ---
- 
-## Repository layout
- 
-```
-README.md           ← this file
-METHODOLOGY.md      ← full method, equations and sources
-data/               ← filtered model table, test-set list
-derivation/         ← hand derivation of b̂ = Q/P (photo or LaTeX)
-notebook.ipynb      ← analysis, one section per method step
-writeup/            ← 2-page PDF, thumbnail, video script
-```
- 
----
-
-### maximum likelihood 
-
-###
 
