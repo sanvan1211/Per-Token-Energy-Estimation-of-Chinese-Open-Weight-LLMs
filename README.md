@@ -1,5 +1,5 @@
 #### PAI Final Project: 
-# Per-token energy estimation of Chinese Open-Weight Large Language Models.=
+# Per-token energy estimation of Chinese Open-Weight Large Language Models
 
 Final Project for Stanford University's Probability for Artificial Intelligence (PAI): Predicting the Energy Use of Unmeasured Chinese LLMs 
 
