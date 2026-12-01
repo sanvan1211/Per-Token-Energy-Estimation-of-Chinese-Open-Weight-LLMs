@@ -34,4 +34,11 @@ Test question: Can the model predict DeepSeek's energy use per-token from other 
 
 ###### (PAI lesson: Maximum Likelihood, Gradient Ascent)
 
+## Regression 
+
+let x = ln(active params) and y = ln(energy per token
+
+### maximum likelihood 
+
+###
 
