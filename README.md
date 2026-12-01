@@ -12,6 +12,22 @@ Also, this project is not a test for accuracy, rather, it’s an implementation 
 
 **PAI Student Portfolio: https://pai.stanford.edu/pai1/portfolio/3lIXwnnpk0VqOmLe7lOonrgzKu62**
 
+
+Measured models (ML.ENERGY)            Unmeasured models
+───────────────────────────            ─────────────────
+Qwen 3, DeepSeek V3.1/R1,      fit     Kimi K3, Qwen 3.8,
+Llama 3.1, Kimi K3.1        ───────►   DeepSeek V4 Flash,
+                           a line in   GLM 5.2, Seed-OSS-36B
+ln(energy) vs ln(size)       logs             │
+                                              ▼
+                              90% range for energy per token
+                                              │
+                                              ▼
+                         × server overhead × cooling (PUE) × grid
+                                              │
+                                              ▼
+                               energy and CO₂ per question
+
 # Methodology
 
 ## 1. Data and Sources: 
