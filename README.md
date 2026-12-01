@@ -16,9 +16,14 @@ Also, this project is not a test for accuracy, rather, it’s an implementation 
 
 ## 1. Data and Sources: 
 
-## 2. Supporting Hardware (known and unknown) 
+### Supporting Hardware (known and unknown) 
 
+## 2. Models: training data and prediction targets
 
-## 3. Models: training data and prediction targets
+## 3. Test set: 
 
-##
+DeepSeek V3.1 and DeepSeek R1, the largest Chinese MoE (mixture of experts) models in the data. 
+
+Test question: Can the model predict DeepSeek's energy use per-token from other other models? 
+
+###### (PAI Lesson: The train Test Split) 
