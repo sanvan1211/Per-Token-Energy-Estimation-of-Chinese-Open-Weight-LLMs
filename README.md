@@ -27,3 +27,11 @@ DeepSeek V3.1 and DeepSeek R1, the largest Chinese MoE (mixture of experts) mode
 Test question: Can the model predict DeepSeek's energy use per-token from other other models? 
 
 ###### (PAI Lesson: The train Test Split) 
+
+## 4. Models: Probabilistic Models, Continuous Random Variables
+
+## 5. Selecting the most accurate model
+
+###### (PAI lesson: Maximum Likelihood, Gradient Ascent)
+
+
