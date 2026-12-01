@@ -12,7 +12,9 @@ Also, this project is not a test for accuracy, rather, it’s an implementation 
 
 **PAI Student Portfolio: https://pai.stanford.edu/pai1/portfolio/3lIXwnnpk0VqOmLe7lOonrgzKu62**
 
- 
+# Methodology
+
+
 ```
 Measured models (ML.ENERGY)            Unmeasured models
 ───────────────────────────            ─────────────────
@@ -30,7 +32,6 @@ ln(energy) vs ln(size)       logs             │
                                energy and CO₂ per question
 ```
  
-# Methodology
 
 ## 1. Data and Sources: 
 
