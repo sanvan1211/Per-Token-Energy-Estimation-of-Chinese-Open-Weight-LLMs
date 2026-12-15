@@ -4,7 +4,7 @@
 Final Project for Stanford University's Probability for Artificial Intelligence (PAI): Predicting the Energy Use of Unmeasured Chinese LLMs 
 
 ## Question: 
-How much energy do the newest Chinese Open-weight models, such as **Kimi K3, Qwen 3.8, Deepseek V4 Flash, GLM 5.2,Seed-OSS** use per token. 
+How much energy does it take for the newest Chinese open-weight models (**Kimi K3, Qwen 3.8, DeepSeek V4 Flash, GLM 5.2** and **Seed-OSS-36B**) to generate one token?
 
 None of these models have been measured by an independent benchmark, this project learns how energy scales with model size that have beeb measured and then predicts the unmeasured ones. Each prediction is a range. 
 
@@ -14,7 +14,7 @@ Also, this project is not a test for accuracy, rather, it’s an implementation 
 
 ## Why this project exists
  
-1. **Energy per token is the building block of AI's carbon footprint.** This project is a sequel to my [AI Power Efficiency Index (APEI)](https://github.com/sanvan1211/apei-ai-power-efficiency-index), which estimates per-token CO₂ as *compute energy × cooling overhead (PUE) × grid carbon intensity*. APEI's weakest link was the first factor: for most frontier models, energy per token has to be estimated. This project treats that estimate as a probability problem.
+1. **Energy per token is the building block of AI's carbon footprint.** This project is a continuation to my [AI Power Efficiency Index (APEI)](https://github.com/sanvan1211/apei-ai-power-efficiency-index), which estimates per-token CO₂ as *compute energy × cooling overhead (PUE) × grid carbon intensity*. APEI's weakest link was the first factor: for most frontier models, energy per token has to be estimated. This project treats that estimate as a probability problem.
 2. **It's a way to implement PAI's lessons on real data.** PAI is an online course modeled after Stanford's CS109, *Probability for Computer Scientists*. **The goal is to use each PAI concept correctly and explain the math behind it, not to produce the most accurate energy estimate possible.** The explanations are written for undergraduates and AP Calculus students.
  
 ## Results at a glance
