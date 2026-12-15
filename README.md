@@ -105,7 +105,7 @@ $$y_i = a + bx_i + \varepsilon_i, \qquad \varepsilon_i \sim \mathcal{N}(0, \sigm
  
 **Why Normal?** Each energy reading is many small effects multiplied together. In log space they add, and by the Central Limit Theorem a sum of many small effects is approximately Normal. *(PAI: Probabilistic Models, Continuous Random Variables)*
  
-### 7. linear regression and maximum likelihood
+### 7. Linear regression and maximum likelihood
  
 Multiply the 23 Normal densities together (allowed because the misses are **independent**) and take the log:
  
