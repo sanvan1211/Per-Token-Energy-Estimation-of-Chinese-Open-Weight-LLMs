@@ -125,7 +125,7 @@ Gradient descent reaches the same answer step by step: b_new = b_old − α·L�
  
 **Why:** it's an independent check of the formula, and it's the same method that trains neural networks. Walking *down* the loss is the same as climbing *up* the log-likelihood. *(PAI: Gradient Ascent; connects to Logistic Regression and Deep Learning)*
  
-### 9. Bayesian Logic Theorem: a distribution for the slope
+### 9. Bayesian Logic Theorem: a distribution for slope
  
 $$\underbrace{f(b \mid \text{data})}_{\text{posterior}} \;\propto\; \underbrace{f(\text{data} \mid b)}_{\text{likelihood}} \times \underbrace{f(b)}_{\text{prior}}, \qquad b \sim \mathcal{N}(1.0,\ 0.5^2)$$
  
